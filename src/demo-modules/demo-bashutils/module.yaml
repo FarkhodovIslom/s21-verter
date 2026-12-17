@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: demo-bashutils
+name: SimpleBashUtils demonstration
+kind: autotest
+project:
+  id: c2-simplebashutils
+  name: C2_SimpleBashUtils
+  directoryNames: [C2_SimpleBashUtils]
+  markers: [src/cat, src/grep]
+image: verter-demo:local
+command: [demo, bashutils]
+stages:
+  - {id: structure, name: Structure}
+  - {id: style, name: Style}
+  - {id: build, name: Build}
+  - {id: tests, name: Tests, total: 8}
+  - {id: memory, name: Memory}

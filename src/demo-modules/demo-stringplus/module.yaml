@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: demo-stringplus
+name: StringPlus demonstration
+kind: autotest
+project:
+  id: c3-s21-stringplus
+  name: C3_s21_stringplus
+  directoryNames: [C3_s21_stringplus]
+image: verter-demo:local
+command: [demo, stringplus]
+stages:
+  - {id: tests, name: Tests, total: 2}

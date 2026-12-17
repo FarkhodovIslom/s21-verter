@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: demo-decimal
+name: Decimal demonstration
+kind: autotest
+project:
+  id: c4-s21-decimal
+  name: C4_s21_decimal
+  directoryNames: [C4_s21_decimal]
+image: verter-demo:local
+command: [demo, decimal]
+stages:
+  - {id: tests, name: Tests, total: 2}
